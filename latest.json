@@ -1,12 +1,11 @@
 {
-  "version": "0.7.13",
-  "versionCode": 32,
-  "apkUrl": "https://github.com/Valtern/Cravewise-Releases/releases/download/v0.7.13/cravewise-v0.7.13.apk",
-  "sha256": "41bbc4535bb85fb78a0e4358eb272666b238535eab1e961e5263b7795d40ca90",
+  "version": "0.7.14",
+  "versionCode": 33,
+  "apkUrl": "https://github.com/Valtern/Cravewise-Releases/releases/download/v0.7.14/cravewise-v0.7.14.apk",
+  "sha256": "9087150b4c7e691703e932f43411653d2205dc71d93ba92876756119ea24bf87",
   "releaseNotes": [
-    "Ingredient search now gives results more room and restores your previous pantry view when you clear the search.",
-    "Pantry ingredients are easier to tap, and navigation labels fit larger text settings."
+    "In Experimental search, enter an original Chinese or Korean dish name to find the matching recipe first when it fits your selected needs."
   ],
-  "sourceCommit": "ae96e0b803c9c507c63056c6a5ef315ff1b84470",
-  "sourcePr": 46
+  "sourceCommit": "d49f30c5bc009fac4507b1ac112655ff14d7b98c",
+  "sourcePr": 47
 }
