@@ -1,11 +1,12 @@
 {
-  "version": "0.7.12",
-  "versionCode": 31,
-  "apkUrl": "https://github.com/Valtern/Cravewise-Releases/releases/download/v0.7.12/cravewise-v0.7.12.apk",
-  "sha256": "c859ed85be3c182245bbf0434e99ca37a0ff3c1661d731cf450aa9ec6317dca1",
+  "version": "0.7.13",
+  "versionCode": 32,
+  "apkUrl": "https://github.com/Valtern/Cravewise-Releases/releases/download/v0.7.13/cravewise-v0.7.13.apk",
+  "sha256": "41bbc4535bb85fb78a0e4358eb272666b238535eab1e961e5263b7795d40ca90",
   "releaseNotes": [
-    "CraveWise update: Speed up recipe searches by reducing database overhead"
+    "Ingredient search now gives results more room and restores your previous pantry view when you clear the search.",
+    "Pantry ingredients are easier to tap, and navigation labels fit larger text settings."
   ],
-  "sourceCommit": "5ff304a8d67c5fab7ced0cddf565c68e1f5c29ae",
-  "sourcePr": 45
+  "sourceCommit": "ae96e0b803c9c507c63056c6a5ef315ff1b84470",
+  "sourcePr": 46
 }
