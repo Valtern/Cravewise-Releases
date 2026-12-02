@@ -1,11 +1,11 @@
 {
-  "version": "0.7.16",
-  "versionCode": 35,
-  "apkUrl": "https://github.com/Valtern/Cravewise-Releases/releases/download/v0.7.16/cravewise-v0.7.16.apk",
-  "sha256": "7282badc67e7347d17791db5eb7e9d1b3200e74914e38bcc78b3a22cbf948839",
+  "version": "0.7.17",
+  "versionCode": 36,
+  "apkUrl": "https://github.com/Valtern/Cravewise-Releases/releases/download/v0.7.17/cravewise-v0.7.17.apk",
+  "sha256": "b6b5c2b8af7dead6cbe7e2452c8404e9a53a2c68b6207e1e18f2c3a0c70721b4",
   "releaseNotes": [
-    "CraveWise update: Show incomplete meal prices separately and preserve strict budget results"
+    "Meal searches and budget browsing spend less time checking the same recipe and price evidence. Recipes still go through the same pantry, dietary and budget checks."
   ],
-  "sourceCommit": "4c67d1bafc2e810dd92b91497b2adb42c7e230f4",
-  "sourcePr": 48
+  "sourceCommit": "690a619b59e3b1cde9efb4a14eaefa4351be695b",
+  "sourcePr": 49
 }
