@@ -1,12 +1,11 @@
 {
-  "version": "0.7.18",
-  "versionCode": 37,
-  "apkUrl": "https://github.com/Valtern/Cravewise-Releases/releases/download/v0.7.18/cravewise-v0.7.18.apk",
-  "sha256": "7ec1381539f84b5623cfe111cfeb3f08d939fc168aa6c6d0dc3d52a382c34a89",
+  "version": "0.7.19",
+  "versionCode": 38,
+  "apkUrl": "https://github.com/Valtern/Cravewise-Releases/releases/download/v0.7.19/cravewise-v0.7.19.apk",
+  "sha256": "8dadf34b573668384114089ebbd67e6d1574cec269e29f26f8c429649a496b73",
   "releaseNotes": [
-    "Meal search adds 15 publisher-reviewed recipes, including a garlic chive and egg stir-fry and a smoked salmon breakfast burrito.",
-    "Ingredient exclusions recognize more names and varieties, including mushrooms, soy sauces and tofu. Optional ingredients are checked too."
+    "This maintenance release carries the 942-recipe catalog. Meal search continues to show confirmed budget matches separately from meals with incomplete prices."
   ],
-  "sourceCommit": "aeedcb07f4c12e5289c6165eeede54705fa3f284",
-  "sourcePr": 50
+  "sourceCommit": "d0efff2feef2c52fa3a89cfa6190d75190579707",
+  "sourcePr": 51
 }
